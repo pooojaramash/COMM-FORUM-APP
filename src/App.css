@@ -1,0 +1,271 @@
+/* GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* GOOGLE FONT FEEL */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  color: #000;
+}
+
+/* APP */
+.app {
+  padding: 20px;
+}
+
+/* LOGIN */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 25px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #ff4b2b;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.login-box input::placeholder {
+  color: #999;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255,215,0,0.5);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 25px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+  margin: 0;
+  color: #ff4b2b;
+  font-size: 24px;
+}
+
+.navbar button {
+  margin: 5px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 20px rgba(56,249,215,0.5);
+}
+
+/* SEARCH */
+.search {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* HOME GRID */
+.home {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(255,165,0,0.3);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #ff4b2b;
+}
+
+.card p {
+  color: #333;
+  font-size: 15px;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.actions button:nth-child(1) {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+}
+
+.actions button:nth-child(2) {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: white;
+}
+
+.actions button:nth-child(3) {
+  background: #777;
+  color: white;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+}
+
+/* FORM */
+.form {
+  max-width: 500px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.9);
+}
+
+.form h2 {
+  text-align: center;
+  color: #ff4b2b;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.form textarea {
+  height: 120px;
+}
+
+.form button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form button:hover {
+  transform: scale(1.05);
+}
+
+/* COMMENTS */
+.comments {
+  margin-top: 10px;
+}
+
+.comments input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.comments button {
+  padding: 8px;
+  margin-left: 5px;
+  border-radius: 8px;
+  border: none;
+  background: #43e97b;
+  cursor: pointer;
+}
+
+.comments .comment {
+  margin-top: 5px;
+  padding: 6px;
+  border-radius: 6px;
+  background: rgba(67,233,123,0.2);
+}
+
+/* PROFILE */
+.form img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  margin-top: 40px;
+  color: #555;
+}
